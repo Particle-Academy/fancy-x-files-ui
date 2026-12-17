@@ -134,7 +134,7 @@ export function RobotsEditor({
             key={i}
             data-x-group={i}
             style={{
-              border: "1px solid var(--rf-border, #e5e7eb)",
+              border: "1px solid var(--rf-border, var(--fancy-border,#e5e7eb))",
               borderRadius: "0.5rem",
               padding: "0.75rem",
               display: "flex",

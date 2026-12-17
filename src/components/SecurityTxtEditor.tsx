@@ -13,8 +13,8 @@ import { IssueList, Section, StringList } from "./internal.js";
  * Tailwind classes, so the rule ships here, in the kit's focus token.
  */
 const EXPIRES_FOCUS_CSS =
-  '[data-x-input="security-expires"]:focus-within{outline:2px solid var(--fancy-focus,var(--color-blue-500,#3b82f6));outline-offset:2px}' +
-  ':where(.dark,[data-theme="dark"]) [data-x-input="security-expires"]:focus-within{outline-color:var(--fancy-focus-dark,var(--color-blue-400,#60a5fa))}';
+  '[data-x-input="security-expires"]:focus-within{outline:2px solid var(--fancy-focus,var(--color-blue-500, var(--fancy-p-info-500,#3b82f6)));outline-offset:2px}' +
+  ':where(.dark,[data-theme="dark"]) [data-x-input="security-expires"]:focus-within{outline-color:var(--fancy-focus-dark,var(--color-blue-400, var(--fancy-p-info-400,#60a5fa)))}';
 
 export interface SecurityTxtEditorProps {
   value: SecurityTxtModel;
@@ -74,7 +74,7 @@ export function SecurityTxtEditor({
             style={{
               padding: "0.4rem 0.6rem",
               borderRadius: "0.4rem",
-              border: "1px solid var(--rf-border, #e5e7eb)",
+              border: "1px solid var(--rf-border, var(--fancy-border,#e5e7eb))",
             }}
           />
         </Field>

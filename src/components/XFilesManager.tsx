@@ -114,7 +114,7 @@ export function XFilesManager({
             style={{
               padding: "0.4rem 0.8rem",
               borderRadius: "0.4rem",
-              border: "1px solid var(--rf-border, #e5e7eb)",
+              border: "1px solid var(--rf-border, var(--fancy-border,#e5e7eb))",
               cursor: "pointer",
               background: "transparent",
             }}

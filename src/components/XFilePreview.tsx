@@ -34,7 +34,7 @@ export function XFilePreview({
           alignItems: "center",
           justifyContent: "space-between",
           padding: "0.5rem 0.75rem",
-          borderBottom: "1px solid var(--rf-border, #e5e7eb)",
+          borderBottom: "1px solid var(--rf-border, var(--fancy-border,#e5e7eb))",
         }}
       >
         <code style={{ fontSize: "0.8rem" }} data-x-preview-name={kind}>
