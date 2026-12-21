@@ -86,7 +86,7 @@ export function SitemapEditor({
               <Button
                 type="button"
                 variant="ghost"
-                color="red"
+                color="danger"
                 onClick={() => removeUrl(i)}
                 data-x-remove={`sitemap-url:${i}`}
               >

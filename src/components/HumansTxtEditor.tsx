@@ -91,7 +91,7 @@ export function HumansTxtEditor({
             <Button
               type="button"
               variant="ghost"
-              color="red"
+              color="danger"
               onClick={() => removeMember(i)}
               data-x-remove={`humans-member:${i}`}
             >

@@ -182,7 +182,7 @@ export function XFilesManager({
                 {X_FILE_META[kind].label}
                 {count > 0 ? (
                   <Badge
-                    color="amber"
+                    color="warning"
                     variant="soft"
                     size="sm"
                     style={{ marginLeft: "0.4rem" }}

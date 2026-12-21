@@ -15,6 +15,8 @@ upgrading.
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
 ### Security
 
 - Patch the cross-spawn development dependency tree for GHSA-ghv9-86vm-4v8m on Windows; the published package is unchanged.
@@ -23,6 +25,8 @@ upgrading.
 
 ### Changed
 
+- **BREAKING: needs `@particle-academy/react-fancy` 6.33.0 or newer** (peer range `>=6.33.0 <7.0.0`, was `>=4`), the release that added the intent colours used below. **To do:** `npm install @particle-academy/react-fancy@^6.33.0` before or with this upgrade. No prop changed.
+- **Every colour follows the theme.** The editors passed fixed hues to react-fancy (`red`, `amber`), which a theme cannot restyle. They now pass intents: remove buttons, blocked paths and the pinned-Disallow notice are `danger`; validation issues and issue counts are `warning`. **No default colour looks different:** each intent paints the hue it replaces until a theme sets `--fancy-p-*`. Ordinary chips stay `slate`, a neutral with no intent.
 - **Chrome colours read the kit-wide `--fancy-*` tokens.** Hex colours in this package's own chrome (panels, borders, text, focus and selection) now resolve through react-fancy's semantic roles (`--fancy-surface`, `--fancy-text-muted`, `--fancy-border-dark`, ...) or a `--fancy-p-*` primitive, with the same hex as the fallback. Package-local variables keep working and still win when set. **Nothing to do:** with no token set, every colour is unchanged. Document content, data colours and colours handed to a canvas or editor engine stay literal.
 - **CI: the lab-certificate gate verifies against the lab's rotated key list.**
   The lab's first signing key is retired: certificates it already issued still

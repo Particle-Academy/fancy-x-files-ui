@@ -40,7 +40,7 @@ npm install @particle-academy/fancy-x-files-ui
 ```
 
 Peer deps: `react` (^19), `react-dom`, and
-`@particle-academy/react-fancy` (>= 4). Make sure react-fancy's stylesheet is
+`@particle-academy/react-fancy` (>= 6.33.0, < 7). Make sure react-fancy's stylesheet is
 loaded in your app — this package ships no CSS of its own.
 
 ## Quick start — `<XFilesManager>`

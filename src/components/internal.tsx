@@ -16,7 +16,7 @@ export function IssueList({
 }) {
   if (!issues.length) return null;
   return (
-    <Callout color="amber" data-x-issues={testid ?? ""}>
+    <Callout color="warning" data-x-issues={testid ?? ""}>
       <ul style={{ margin: 0, paddingLeft: "1.1rem" }}>
         {issues.map((issue, i) => (
           <li key={i} data-x-issue>
@@ -90,7 +90,7 @@ export function StringList({
           return (
             <Badge
               key={value}
-              color={isBlocked ? "red" : "slate"}
+              color={isBlocked ? "danger" : "slate"}
               variant={isBlocked ? "soft" : "outline"}
               data-x-chip={`${handle}:${value}`}
               title={

@@ -111,7 +111,7 @@ export function AgentsEditor({
               <Button
                 type="button"
                 variant="ghost"
-                color="red"
+                color="danger"
                 onClick={() => removeAgent(i)}
                 data-x-remove={`agents-agent:${i}`}
               >

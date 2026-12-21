@@ -120,7 +120,7 @@ export function LlmsTxtEditor({
               <Button
                 type="button"
                 variant="ghost"
-                color="red"
+                color="danger"
                 onClick={() => removeSection(si)}
                 data-x-remove={`llms-section:${si}`}
               >
@@ -171,7 +171,7 @@ export function LlmsTxtEditor({
                 <Button
                   type="button"
                   variant="ghost"
-                  color="red"
+                  color="danger"
                   onClick={() => removeLink(si, li)}
                   data-x-remove={`llms-link:${si}:${li}`}
                 >

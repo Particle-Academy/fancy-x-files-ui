@@ -10,7 +10,7 @@ is, is in [README.md](./README.md). Notes for working ON this repo's code are in
 npm install @particle-academy/fancy-x-files-ui @particle-academy/react-fancy
 ```
 
-- **Peers:** `react ^19`, `react-dom ^19`, `@particle-academy/react-fancy >=4`.
+- **Peers:** `react ^19`, `react-dom ^19`, `@particle-academy/react-fancy >=6.33.0 <7.0.0`.
 - **Node:** `>=22`.
 - Load react-fancy's stylesheet; this package ships no CSS of its own.
 - Backends that serve the files: `particle-academy/fancy-x-files` (Composer) or

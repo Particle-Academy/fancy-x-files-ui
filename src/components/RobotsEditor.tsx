@@ -81,7 +81,7 @@ export function RobotsEditor({
           ) : null
         }
       >
-        <Callout color="red">
+        <Callout color="danger">
           Paths added here are pinned <strong>Disallow</strong> on every
           user-agent group and can never be marked Allow. This mirrors the
           server-side <code>protect()</code> safety rail.
@@ -153,7 +153,7 @@ export function RobotsEditor({
               <Button
                 type="button"
                 variant="ghost"
-                color="red"
+                color="danger"
                 onClick={() => removeGroup(i)}
                 data-x-remove={`robots-group:${i}`}
                 disabled={value.groups.length <= 1}
